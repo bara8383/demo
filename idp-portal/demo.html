@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IDP Portal Demo</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <h1>IDP Portal</h1>
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">Software Catalog</a>
+          <a href="#">Scaffolder</a>
+          <a href="#">TechDocs</a>
+          <a href="#">CI/CD</a>
+        </nav>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h2>Developer Home</h2>
+            <p>Backstage 風の internal developer platform UI モック</p>
+          </div>
+          <button>+ New Component</button>
+        </header>
+
+        <section class="summary-grid">
+          <article class="stat-card"><span>Total Components</span><strong>124</strong></article>
+          <article class="stat-card"><span>Healthy</span><strong>102</strong></article>
+          <article class="stat-card"><span>Warnings</span><strong>14</strong></article>
+          <article class="stat-card"><span>Critical</span><strong>8</strong></article>
+        </section>
+
+        <section class="panel">
+          <h3>Service Catalog</h3>
+          <table>
+            <thead><tr><th>Name</th><th>Owner</th><th>Tier</th><th>Health</th></tr></thead>
+            <tbody>
+              <tr><td>payments-api</td><td>fintech-team</td><td>Tier 1</td><td><span class="badge badge-healthy">healthy</span></td></tr>
+              <tr><td>user-profile-web</td><td>frontend-core</td><td>Tier 2</td><td><span class="badge badge-warning">warning</span></td></tr>
+              <tr><td>catalog-sync-job</td><td>platform-eng</td><td>Tier 3</td><td><span class="badge badge-healthy">healthy</span></td></tr>
+              <tr><td>order-fulfillment</td><td>commerce-squad</td><td>Tier 1</td><td><span class="badge badge-critical">critical</span></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="panel">
+          <h3>Platform Workflows</h3>
+          <div class="workflow-list">
+            <article class="workflow-item"><h4>Create New Service</h4><p>Scaffolder テンプレートで標準構成のサービスを作成</p><button>Launch</button></article>
+            <article class="workflow-item"><h4>Request Cloud Sandbox</h4><p>開発用のクラウド環境をセルフサービスで払い出し</p><button>Launch</button></article>
+            <article class="workflow-item"><h4>Register Existing Component</h4><p>catalog-info.yaml を使って既存資産を登録</p><button>Launch</button></article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
