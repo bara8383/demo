@@ -1,0 +1,151 @@
+:root {
+  font-family: Inter, "Noto Sans JP", sans-serif;
+  color: #f4f6f8;
+  background: #0f1724;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0b1220;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #111b2d;
+  padding: 1.5rem 1rem;
+  border-right: 1px solid #233149;
+}
+
+.sidebar h1 {
+  font-size: 1.15rem;
+  margin: 0 0 1.25rem;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.sidebar a {
+  color: #cad6f1;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.main {
+  padding: 1.5rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.topbar h2 {
+  margin: 0;
+}
+
+.topbar p {
+  color: #a7b4d2;
+  margin: 0.3rem 0 0;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.55rem 0.9rem;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card,
+.panel,
+.workflow-item {
+  background: #121c2f;
+  border: 1px solid #273857;
+  border-radius: 12px;
+}
+
+.stat-card {
+  padding: 1rem;
+}
+
+.stat-card span {
+  color: #9eb0d6;
+  font-size: 0.85rem;
+}
+
+.stat-card strong {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 1.4rem;
+}
+
+.panel {
+  padding: 1rem;
+  margin-bottom: 1.3rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.7rem;
+  border-bottom: 1px solid #24334f;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.badge-healthy { background: #134e2f; }
+.badge-warning { background: #6b4d08; }
+.badge-critical { background: #6a1b1b; }
+
+.workflow-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.workflow-item {
+  padding: 1rem;
+}
+
+.workflow-item h4 {
+  margin: 0 0 0.4rem;
+}
+
+.workflow-item p {
+  color: #a9b8d6;
+  min-height: 2.7rem;
+}
